@@ -1,0 +1,108 @@
+{
+  "run_at": "2026-12-22T09:30:35Z",
+  "rows_batch": 8000,
+  "rows_stream": 1000,
+  "duplicates_removed": 0,
+  "rows_out": 9000,
+  "status": "passed",
+  "checks": [
+    {
+      "check": "has_rows",
+      "severity": "error",
+      "failing_rows": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "check": "reading_id_present",
+      "severity": "error",
+      "failing_rows": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "check": "event_time_valid",
+      "severity": "error",
+      "failing_rows": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "check": "machine_id_known",
+      "severity": "error",
+      "failing_rows": 0,
+      "passed": true,
+      "note": "every reading must belong to a machine in the machines table"
+    },
+    {
+      "check": "quality_tier_valid",
+      "severity": "error",
+      "failing_rows": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "check": "sensor_values_present",
+      "severity": "error",
+      "failing_rows": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "check": "air_temp_k_in_range",
+      "severity": "error",
+      "failing_rows": 0,
+      "passed": true,
+      "note": "250 to 350"
+    },
+    {
+      "check": "process_temp_k_in_range",
+      "severity": "error",
+      "failing_rows": 0,
+      "passed": true,
+      "note": "250 to 350"
+    },
+    {
+      "check": "rotational_speed_rpm_in_range",
+      "severity": "error",
+      "failing_rows": 0,
+      "passed": true,
+      "note": "0 to 5000"
+    },
+    {
+      "check": "torque_nm_in_range",
+      "severity": "error",
+      "failing_rows": 0,
+      "passed": true,
+      "note": "0 to 200"
+    },
+    {
+      "check": "tool_wear_min_in_range",
+      "severity": "error",
+      "failing_rows": 0,
+      "passed": true,
+      "note": "0 to 500"
+    },
+    {
+      "check": "flags_are_binary",
+      "severity": "error",
+      "failing_rows": 0,
+      "passed": true,
+      "note": ""
+    },
+    {
+      "check": "labels_consistent",
+      "severity": "warn",
+      "failing_rows": 26,
+      "passed": false,
+      "note": "a failure-mode flag disagrees with machine_failure; kept and flagged"
+    },
+    {
+      "check": "no_replayed_duplicates",
+      "severity": "warn",
+      "failing_rows": 0,
+      "passed": true,
+      "note": "duplicate reading_ids dropped (stream delivery is at-least-once)"
+    }
+  ]
+}
